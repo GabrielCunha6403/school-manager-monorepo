@@ -1,0 +1,48 @@
+.menu {
+  background-color: #000000;
+  display: flex;
+
+  .route-options {
+    ul {
+      list-style: none;
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      margin: 0;
+      padding: 0;
+      gap: 2rem;
+
+      li {
+        cursor: pointer;
+        font-weight: 500;
+        padding: 0.5rem 0;
+        color: #374151;
+        position: relative;
+        transition: color 0.2s ease;
+
+        &:hover {
+            color: #34d399;
+        }
+
+        &::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            bottom: -4px;
+            width: 0%;
+            height: 2px;
+            background: #34d399;
+            transition: width 0.3s ease;
+        }
+
+        &:hover::after {
+            width: 100%;
+        }
+      }
+
+        .active {
+            color: #34d399;
+        }
+    }
+  }
+}
