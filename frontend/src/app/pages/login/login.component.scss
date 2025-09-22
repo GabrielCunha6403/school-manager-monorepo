@@ -1,0 +1,12 @@
+.login-container {
+    background-color: #09090b;
+    padding: 42px 36px;
+    border-radius: 8px;
+    i {
+        font-size: 5rem;
+    }
+}
+
+:host ::ng-deep p-password input {
+  width: 100% !important;
+}

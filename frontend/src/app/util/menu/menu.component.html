@@ -1,0 +1,25 @@
+<div class="menu flex justify-center px-3">
+    <div class="content-menu sm:w-[80vw] p-4 flex justify-between aling-center">
+        <div class="route-options">
+            <ul>
+                @for (item of routeList; track $index) {
+                    <li>
+                        <button [routerLink]="item.route" [class]="router.url == item.route ? 'active' : ''">
+                            {{ item.label }}
+                        </button>
+                    </li>
+                }
+            </ul>
+        </div>
+        <div class="flex flex-row">
+            <div class="flex aling-center p-2 mr-4">
+                <i class="pi pi-user mr-2"></i>
+                <label>{{ username }}</label>
+            </div>
+            <button (click)="logout()">
+                <i class="pi pi-power-off"></i>
+                Logout
+            </button>
+        </div>
+    </div>
+</div>

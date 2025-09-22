@@ -1,0 +1,18 @@
+<div class="h-full flex items-center">
+    <div class="login-container">
+        <div class="grid max-w-md w-auto sm:w-[24rem]">
+            <div class="col-12 flex justify-center mb-[3rem]">
+                <i class="pi pi-user"></i>
+            </div>
+            <div class="col-12 flex flex-col mb-3">
+                <span>Nome</span>
+                <input type="text" [(ngModel)]="username" pInputText placeholder="Digite seu nome">
+            </div>
+            <div class="col-12 flex flex-col mb-[2.5rem]">
+                <span>Senha</span>
+                <p-password [(ngModel)]="password" class="w-full flex" styleClass="w-full" placeholder="Digite sua senha" feedback="false" [toggleMask]="true" />
+            </div>
+            <p-button styleClass="w-full" class="mb-4" label="Entrar" (click)="login()"></p-button>
+        </div>
+    </div>
+</div>
