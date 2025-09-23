@@ -10,7 +10,22 @@
                 formControlName="coordenador"
                 optionLabel="nmUser" 
                 placeholder="Selecione" 
-                class="w-full mb-4" />
+                class="w-full mb-4">
+            
+                <ng-template pTemplate="empty">
+                    <div class="flex flex-col items-center justify-center py-6 text-gray-500">
+                        <svg xmlns="http://www.w3.org/2000/svg" 
+                            class="h-8 w-8 mb-2 text-gray-400" 
+                            fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M12 8c-1.1 0-2 .9-2 2v2H8v-2c0-2.2 1.8-4 4-4s4 1.8 4 4v2h-2v-2c0-1.1-.9-2-2-2z" />
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M6 12h12v8H6z" />
+                        </svg>
+                        <span class="text-sm text-center">Nenhuma opção disponível. Peça ao ADMINISTRADOR para cadastrar Usuários do tipo Coordenador.</span>
+                    </div>
+                </ng-template>
+            </p-select>
             <span>Carga horária</span>
             <p-inputnumber inputId="integeronly" formControlName="nrCargaHoraria" class="w-full" placeholder="Digite carga horária do curso" />
             <div class="flex flex-col justify-end mt-4 sm:flex-row gap-2">
