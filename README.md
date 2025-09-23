@@ -66,10 +66,10 @@ Existem alguns **usuários modelos** cadastrados no Keycloak, cada um com permis
 
 ## Pré-requisitos
 
-- Docker e Docker Compose
+- Docker
 - Node.js 20.17.0
+- Angular 18 Standalone
 - Java 21
-- Git
 
 ---
 
@@ -164,4 +164,5 @@ Se você deseja contribuir com o projeto:
 ## Licença
 
 Este projeto está licenciado sob a **MIT License**. Consulte o arquivo `LICENSE` para mais detalhes.
+
 
